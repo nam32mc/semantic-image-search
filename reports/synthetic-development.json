@@ -1,0 +1,87 @@
+{
+  "k": 1,
+  "query_count": 6,
+  "recall_at_k": 1.0,
+  "mrr_at_k": 1.0,
+  "cases": [
+    {
+      "query": "a red circle on a white background",
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "results": [
+        {
+          "id": "88943aee69114cc0996a123aaf0a1603",
+          "name": "red-circle.png",
+          "url": "/api/images/88943aee69114cc0996a123aaf0a1603",
+          "score": 0.30743318796157837
+        }
+      ]
+    },
+    {
+      "query": "a red square on a white background",
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "results": [
+        {
+          "id": "8bd6e78db1e44c5ebb78f02a0fa7198c",
+          "name": "red-square.png",
+          "url": "/api/images/8bd6e78db1e44c5ebb78f02a0fa7198c",
+          "score": 0.31948885321617126
+        }
+      ]
+    },
+    {
+      "query": "a green circle on a white background",
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "results": [
+        {
+          "id": "ae646379ba694082bc3924dc289d3623",
+          "name": "green-circle.png",
+          "url": "/api/images/ae646379ba694082bc3924dc289d3623",
+          "score": 0.35890913009643555
+        }
+      ]
+    },
+    {
+      "query": "a green square on a white background",
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "results": [
+        {
+          "id": "8d782f2f432a434184783ee65e60bea5",
+          "name": "green-square.png",
+          "url": "/api/images/8d782f2f432a434184783ee65e60bea5",
+          "score": 0.3330745995044708
+        }
+      ]
+    },
+    {
+      "query": "a blue circle on a white background",
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "results": [
+        {
+          "id": "0ba14881c7454b4e9beb56da4868839e",
+          "name": "blue-circle.png",
+          "url": "/api/images/0ba14881c7454b4e9beb56da4868839e",
+          "score": 0.342404305934906
+        }
+      ]
+    },
+    {
+      "query": "a blue square on a white background",
+      "recall": 1.0,
+      "reciprocal_rank": 1.0,
+      "results": [
+        {
+          "id": "0ec7cdf86b504f2aba53a334783bf427",
+          "name": "blue-square.png",
+          "url": "/api/images/0ec7cdf86b504f2aba53a334783bf427",
+          "score": 0.3245176374912262
+        }
+      ]
+    }
+  ],
+  "note": "Interpret together with dataset provenance. Synthetic development queries are not an independent real-image benchmark."
+}

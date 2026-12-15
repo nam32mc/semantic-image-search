@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": [
+    "/",
+    "/health",
+    "/static/app.js",
+    "/static/style.css",
+    "/api/info",
+    "/openapi.json",
+    "/api/index",
+    "/api/search"
+  ],
+  "details": {
+    "upload_index_search_download": true,
+    "temporary_fixture_removed": true
+  },
+  "wall_seconds": 18.955,
+  "scope": "Actual local HTTP and model integration; not browser interaction or a latency benchmark"
+}

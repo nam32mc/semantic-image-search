@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Forma · Tìm tranh bằng mô tả</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      :root {
+        --accent: #5941ab;
+        --bg: #f5f3f9;
+        --ink: #262238;
+        --surface: #fff;
+        --on: #fff;
+        color-scheme: light;
+      }
+    </style>
+  </head>
+  <body class="app8">
+    <header>
+      <div class="row brand"><b>◩</b>Forma</div>
+      <nav class="row">
+        <span id="mode">Mẫu có sẵn</span><a class="live" href="/docs">API ↗</a
+        ><a href="#evidence">Đánh giá ↓</a>
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <small>IMAGE RETRIEVAL / CLIP</small>
+          <h1>Tìm tranh bằng mô tả</h1>
+          <p>Khám phá sáu tranh minh họa qua những cụm từ tiếng Anh.</p>
+        </div>
+        <div class="score">
+          <strong>0,978</strong><span>Recall@5 · 500 truy vấn</span>
+        </div>
+      </section>
+      <div id="work"></div>
+      <div role="status" id="status"></div>
+      <footer id="evidence">
+        <strong>Recall@5 · 500 truy vấn · 0,978</strong>
+        <p>
+          Benchmark riêng gồm 100 ảnh COCO và 6 hình học, tổng 106 ứng viên. Sáu
+          tranh minh họa ở đây dùng cho demo riêng. Điểm cosine không phải xác
+          suất.
+        </p>
+        <span id="hint"
+          >Đang xem kết quả mẫu đã lưu. Để xử lý dữ liệu mới, mở run.bat trong
+          thư mục dự án.</span
+        >
+      </footer>
+    </main>
+    <script src="examples.js"></script>
+    <script src="ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

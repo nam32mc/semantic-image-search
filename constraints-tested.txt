@@ -1,0 +1,13 @@
+# Tested direct dependency constraints; CUDA build suffixes are omitted for portability.
+Pillow==12.3.0
+fastapi==0.165.0
+httpx==0.29.0
+numpy==2.5.5
+pydantic==2.14.4
+pytest==9.2.0
+python-multipart==0.0.34
+requests==2.34.2
+torch==2.7.1
+torchvision==0.22.1
+transformers==4.57.6
+uvicorn==0.55.0
